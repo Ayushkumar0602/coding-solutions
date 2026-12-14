@@ -40,9 +40,9 @@ Output: "acdb"
 ## Solution
 
 **Language:** C++  
-**Runtime:** 1 ms (beats 39.22%)  
-**Memory:** 9.4 MB (beats 47.78%)  
-**Submitted:** 2026-11-11T10:48:42.092Z  
+**Runtime:** 1 ms (beats 55.09%)  
+**Memory:** 9.5 MB (beats 26.17%)  
+**Submitted:** 2026-12-14T05:41:05.199Z  
 
 ```cpp
 class Solution {
