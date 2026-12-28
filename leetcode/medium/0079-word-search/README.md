@@ -4,12 +4,14 @@
 
 ## Problem
 
-Given an `m x n` grid of characters `board` and a string `word`, return `true`  *if*  `word`  *exists in the grid*.
+Given an `m x n` grid of characters `board` and a string `word`, return `true` *if* `word` *exists in the grid*.
 
 The word can be constructed from letters of sequentially adjacent cells, where adjacent cells are horizontally or vertically neighboring. The same letter cell may not be used more than once.
 
  
 
+Original
+C++
  **Example 1:** 
 
 ```
@@ -38,22 +40,22 @@ Output: false
 
  **Constraints:** 
 
-- m == board.length
-- n = board[i].length
-- 1 <= m, n <= 6
-- 1 <= word.length <= 15
-- board and word consists of only lowercase and uppercase English letters.
+- `m == board.length`
+- `n = board[i].length`
+- `1 <= m, n <= 6`
+- `1 <= word.length <= 15`
+- `board` and `word` consists of only lowercase and uppercase English letters.
 
  
 
- **Follow up:**  Could you use search pruning to make your solution faster with a larger `board`?
+ **Follow up:** Could you use search pruning to make your solution faster with a larger `board`?
 
 ## Solution
 
 **Language:** C++  
-**Runtime:** 195 ms (beats 70.94%)  
-**Memory:** 10.3 MB (beats 98.94%)  
-**Submitted:** 2026-10-19T08:16:20.806Z  
+**Runtime:** 244 ms (beats 84.33%)  
+**Memory:** 10.6 MB (beats 61.70%)  
+**Submitted:** 2026-12-28T04:21:11.103Z  
 
 ```cpp
 class Solution {
